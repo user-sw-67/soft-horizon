@@ -1,0 +1,899 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SOFT HORIZON — студия йоги на Патриарших</title>
+  <meta name="description" content="Тихая студия йоги в центре Москвы: хатха, винаяса, инь и медитация. Небольшие группы, живые преподаватели, первое занятие за 500 ₽.">
+  <meta name="theme-color" content="#120f0c">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23120f0c'/%3E%3Ccircle cx='32' cy='33' r='13' fill='none' stroke='%23d08258' stroke-width='2.5'/%3E%3Cpath d='M8 33h48' stroke='%23e8d3b7' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="grain" aria-hidden="true"></div>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient__blob ambient__blob--clay"></span>
+    <span class="ambient__blob ambient__blob--sage"></span>
+  </div>
+
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#hero" class="logo" aria-label="Soft Horizon — на главную">
+        <span class="logo__mark" aria-hidden="true">
+          <svg viewBox="0 0 40 40" fill="none">
+            <circle cx="20" cy="21" r="10.5" stroke="currentColor" stroke-width="1.6"/>
+            <path d="M3 21h34" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="logo__text">soft<span>horizon</span></span>
+      </a>
+
+      <nav class="nav" id="nav-menu" aria-label="Основная навигация">
+        <ul class="nav__list">
+          <li><a href="#philosophy" class="nav__link">О студии</a></li>
+          <li><a href="#directions" class="nav__link">Направления</a></li>
+          <li><a href="#teachers" class="nav__link">Преподаватели</a></li>
+          <li><a href="#pricing" class="nav__link">Стоимость</a></li>
+          <li><a href="#faq" class="nav__link">Вопросы</a></li>
+        </ul>
+        <div class="nav__mobile-actions">
+          <a href="#quiz" class="btn btn--ghost btn--full">Подобрать практику</a>
+          <button type="button" class="btn btn--primary btn--full" data-open-modal="modal-booking">Первое занятие — 500 ₽</button>
+          <a href="tel:+74951234567" class="nav__phone">+7 495 123-45-67</a>
+        </div>
+      </nav>
+
+      <div class="header__actions">
+        <a href="tel:+74951234567" class="header__phone">+7 495 123-45-67</a>
+        <button type="button" class="btn btn--primary header__cta" data-open-modal="modal-booking">Пробное занятие</button>
+        <button type="button" class="burger" id="burger-btn" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="hero">
+      <div class="hero__sky" aria-hidden="true">
+        <span class="hero__sun"></span>
+        <span class="hero__halo"></span>
+        <span class="hero__line hero__line--1"></span>
+        <span class="hero__line hero__line--2"></span>
+        <span class="hero__line hero__line--3"></span>
+      </div>
+
+      <div class="container hero__grid">
+        <div class="hero__content">
+          <span class="badge reveal">Студия йоги на Патриарших · с 2014 года</span>
+          <h1 class="hero__title reveal">
+            Дыши глубже.<br>
+            Живи <em>мягче</em>.
+          </h1>
+          <p class="hero__subtitle reveal">
+            Тихое пространство в центре Москвы, где утро начинается с дыхания, а вечер заканчивается тишиной. Группы до 12 человек, живые преподаватели и никакой гонки за идеальной позой.
+          </p>
+          <div class="hero__actions reveal">
+            <button type="button" class="btn btn--primary btn--lg" data-open-modal="modal-booking">
+              Первое занятие — 500 ₽
+            </button>
+            <a href="#quiz" class="btn btn--ghost btn--lg">
+              Подобрать практику
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </a>
+          </div>
+          <p class="hero__note reveal">60 минут · коврики, пледы и травяной чай включены</p>
+
+          <dl class="hero__stats reveal">
+            <div class="stat">
+              <dt class="stat__label">лет практики</dt>
+              <dd class="stat__value"><span data-target="12">0</span></dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">учеников</dt>
+              <dd class="stat__value"><span data-target="2400">0</span><i>+</i></dd>
+            </div>
+            <div class="stat">
+              <dt class="stat__label">рейтинг на Яндекс Картах</dt>
+              <dd class="stat__value"><span data-target="4.9" data-decimals="1">0</span></dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__visual reveal">
+          <div class="stage" id="stage">
+            <div class="stage__frame">
+              <div class="stage__glow" aria-hidden="true"></div>
+              <svg class="stage__figure" viewBox="0 0 260 340" fill="none" aria-hidden="true">
+                <defs>
+                  <linearGradient id="lineGrad" x1="40" y1="40" x2="220" y2="320" gradientUnits="userSpaceOnUse">
+                    <stop offset="0" stop-color="#f3ddc2"/>
+                    <stop offset="0.55" stop-color="#d9b48d"/>
+                    <stop offset="1" stop-color="#c07a52"/>
+                  </linearGradient>
+                </defs>
+                <circle cx="130" cy="148" r="104" stroke="url(#lineGrad)" stroke-opacity="0.35" stroke-width="1"/>
+                <circle cx="130" cy="148" r="78" stroke="url(#lineGrad)" stroke-opacity="0.18" stroke-width="1"/>
+                <g class="stage__breath" stroke="url(#lineGrad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="130" cy="78" r="19"/>
+                  <path d="M118 114c4-5 19-5 24 0"/>
+                  <path d="M130 98v68"/>
+                  <path d="M118 114c-8 4-14 9-16 16"/>
+                  <path d="M142 114c8 4 14 9 16 16"/>
+                  <path d="M102 130c-5 12-9 22-11 38"/>
+                  <path d="M158 130c5 12 9 22 11 38"/>
+                  <path d="M127 166c-15-2-30 5-39 14"/>
+                  <path d="M133 166c15-2 30 5 39 14"/>
+                  <path d="M88 180c11 14 30 17 42 9"/>
+                  <path d="M172 180c-11 14-30 17-42 9"/>
+                  <path d="M84 191c14 11 78 11 92 0"/>
+                  <circle cx="89" cy="170" r="2.6" fill="url(#lineGrad)" stroke="none"/>
+                  <circle cx="171" cy="170" r="2.6" fill="url(#lineGrad)" stroke="none"/>
+                </g>
+                <path d="M48 262h164" stroke="url(#lineGrad)" stroke-opacity="0.5" stroke-width="1.4" stroke-linecap="round"/>
+                <path d="M70 278h120" stroke="url(#lineGrad)" stroke-opacity="0.22" stroke-width="1" stroke-linecap="round"/>
+              </svg>
+              <span class="stage__caption">зал «Небо» · 07:30</span>
+            </div>
+
+            <div class="stage__orbit" aria-hidden="true">
+              <svg viewBox="0 0 200 200">
+                <defs>
+                  <path id="orbitPath" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/>
+                </defs>
+                <text>
+                  <textPath href="#orbitPath" startOffset="0">SOFT HORIZON · YOGA STUDIO · BREATHE ·</textPath>
+                </text>
+              </svg>
+            </div>
+
+            <div class="float-card float-card--schedule">
+              <span class="float-card__eyebrow">ближайшее занятие</span>
+              <strong class="float-card__title">Винаяса · рассвет</strong>
+              <span class="float-card__meta">08:00 · Мира · 3 места</span>
+              <span class="float-card__pulse">идёт набор</span>
+            </div>
+
+            <div class="float-card float-card--rating">
+              <strong>4,9</strong>
+              <span>312 отзывов</span>
+              <span class="stars" aria-label="5 из 5">★★★★★</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>дыши глубже</span><i>✦</i>
+        <span>двигайся осознанно</span><i>✦</i>
+        <span>замедляйся</span><i>✦</i>
+        <span>возвращайся к себе</span><i>✦</i>
+        <span>мягкая сила</span><i>✦</i>
+        <span>дыши глубже</span><i>✦</i>
+        <span>двигайся осознанно</span><i>✦</i>
+        <span>замедляйся</span><i>✦</i>
+        <span>возвращайся к себе</span><i>✦</i>
+        <span>мягкая сила</span><i>✦</i>
+      </div>
+    </div>
+
+    <section class="section" id="philosophy">
+      <div class="container">
+        <div class="philosophy">
+          <div class="philosophy__intro reveal">
+            <span class="eyebrow">о студии</span>
+            <h2 class="section__title">Не про идеальные позы.<br>Про <em>честное дыхание</em>.</h2>
+            <p class="philosophy__text">
+              Soft Horizon появился как маленькая комната на крыше, где по утрам было слышно только птиц и собственное дыхание. Сегодня у нас два зала, одиннадцать преподавателей и всё та же идея: практика должна возвращать, а не забирать силы.
+            </p>
+            <p class="philosophy__text">
+              Здесь не нужно быть гибким, молодым или «духовным». Достаточно прийти и лечь на коврик — остальное сделает дыхание.
+            </p>
+            <a href="#teachers" class="link-arrow">Познакомиться с командой <span>→</span></a>
+          </div>
+
+          <figure class="studio-card reveal">
+            <div class="studio-card__visual" aria-hidden="true">
+              <span class="studio-card__window"></span>
+              <span class="studio-card__sun"></span>
+              <span class="studio-card__floor"></span>
+              <span class="studio-card__plant studio-card__plant--1"></span>
+              <span class="studio-card__plant studio-card__plant--2"></span>
+            </div>
+            <figcaption class="studio-card__caption">
+              <span>Москва, Хлебный переулок, 9</span>
+              <span>2 зала · 180 м² · 4 минуты от метро</span>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="principles">
+          <article class="principle reveal">
+            <span class="principle__num">01</span>
+            <h3 class="principle__title">Маленькие группы</h3>
+            <p class="principle__text">До 12 человек, чтобы преподаватель видел каждого и мог поправить мягко, без конвейера.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="principle__num">02</span>
+            <h3 class="principle__title">Живые преподаватели</h3>
+            <p class="principle__text">Никаких записанных видео и подмены. Каждую практику ведёт человек, который знает вас по имени.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="principle__num">03</span>
+            <h3 class="principle__title">Тишина в центре города</h3>
+            <p class="principle__text">Два зала с деревянными полами, тёплым светом и полной звукоизоляцией от переулка.</p>
+          </article>
+          <article class="principle reveal">
+            <span class="principle__num">04</span>
+            <h3 class="principle__title">Без подписки на страх</h3>
+            <p class="principle__text">Никаких звонков «где вы пропали». Заморозка, перенос и пауза — по одному сообщению.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="directions">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">практики</span>
+            <h2 class="section__title">Выбери свой <em>ритм</em></h2>
+          </div>
+          <p class="section__lead">
+            Четыре направления, которые закрывают почти всё: от первого знакомства с телом до тихой вечерней практики. Можно смешивать — абонемент действует на все занятия.
+          </p>
+        </div>
+
+        <div class="directions">
+          <article class="direction reveal">
+            <div class="direction__top">
+              <span class="direction__num">01</span>
+              <span class="direction__meta">60 мин · любой уровень</span>
+            </div>
+            <h3 class="direction__title">Хатха</h3>
+            <p class="direction__subtitle">Основа и опора</p>
+            <p class="direction__text">Спокойная практика статичных поз. Учимся стоять устойчиво, дышать ровно и замечать, где в теле живёт напряжение.</p>
+            <button type="button" class="direction__link" data-open-modal="modal-booking" data-booking-direction="Хатха">
+              Записаться <span>→</span>
+            </button>
+          </article>
+
+          <article class="direction reveal">
+            <div class="direction__top">
+              <span class="direction__num">02</span>
+              <span class="direction__meta">75 мин · средний уровень</span>
+            </div>
+            <h3 class="direction__title">Винаяса</h3>
+            <p class="direction__subtitle">Дыхание в движении</p>
+            <p class="direction__text">Плавные связки, где одно движение вырастает из другого. Согревает тело, прочищает голову и заканчивается долгим выдохом.</p>
+            <button type="button" class="direction__link" data-open-modal="modal-booking" data-booking-direction="Винаяса">
+              Записаться <span>→</span>
+            </button>
+          </article>
+
+          <article class="direction reveal">
+            <div class="direction__top">
+              <span class="direction__num">03</span>
+              <span class="direction__meta">75 мин · любой уровень</span>
+            </div>
+            <h3 class="direction__title">Инь-йога</h3>
+            <p class="direction__subtitle">Тишина в глубине</p>
+            <p class="direction__text">Долгие паузы в мягких позах с пледами и болстерами. Работаем с фасциями и нервной системой — идеально после рабочего дня.</p>
+            <button type="button" class="direction__link" data-open-modal="modal-booking" data-booking-direction="Инь-йога">
+              Записаться <span>→</span>
+            </button>
+          </article>
+
+          <article class="direction reveal">
+            <div class="direction__top">
+              <span class="direction__num">04</span>
+              <span class="direction__meta">45 мин · любой уровень</span>
+            </div>
+            <h3 class="direction__title">Медитация</h3>
+            <p class="direction__subtitle">Тишина ума</p>
+            <p class="direction__text">Пранаяма и сидячая медитация. Учимся возвращать внимание, когда оно убегает в третий раз за минуту, — и не злиться на себя.</p>
+            <button type="button" class="direction__link" data-open-modal="modal-booking" data-booking-direction="Медитация">
+              Записаться <span>→</span>
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="teachers">
+      <div class="container">
+        <div class="section__head section__head--split reveal">
+          <div>
+            <span class="eyebrow">команда</span>
+            <h2 class="section__title">Люди, с которыми<br><em>легко дышать</em></h2>
+          </div>
+          <div class="filters" role="group" aria-label="Фильтр преподавателей по направлению">
+            <button type="button" class="filter is-active" data-filter="all" aria-pressed="true">Все</button>
+            <button type="button" class="filter" data-filter="hatha" aria-pressed="false">Хатха</button>
+            <button type="button" class="filter" data-filter="vinyasa" aria-pressed="false">Винаяса</button>
+            <button type="button" class="filter" data-filter="yin" aria-pressed="false">Инь</button>
+            <button type="button" class="filter" data-filter="meditation" aria-pressed="false">Медитация</button>
+          </div>
+        </div>
+
+        <div class="teachers" id="teachers-grid">
+          <article class="teacher reveal" data-style="hatha">
+            <div class="teacher__avatar" style="--tone-1:#7d5a44;--tone-2:#c58f63">
+              <span>АВ</span>
+              <i class="teacher__years">12 лет</i>
+            </div>
+            <div class="teacher__body">
+              <span class="teacher__style">хатха · пранаяма</span>
+              <h3 class="teacher__name">Анна Верещагина</h3>
+              <p class="teacher__quote">«Тело не любит спешки. Ему нужно, чтобы его заметили».</p>
+              <button type="button" class="teacher__link" data-teacher="anna">О преподавателе <span>→</span></button>
+            </div>
+          </article>
+
+          <article class="teacher reveal" data-style="vinyasa">
+            <div class="teacher__avatar" style="--tone-1:#6d7259;--tone-2:#b0a883">
+              <span>МК</span>
+              <i class="teacher__years">8 лет</i>
+            </div>
+            <div class="teacher__body">
+              <span class="teacher__style">винаяса · аштанга</span>
+              <h3 class="teacher__name">Мира Ковалёва</h3>
+              <p class="teacher__quote">«Дыхание — единственный ритм, который всегда с тобой».</p>
+              <button type="button" class="teacher__link" data-teacher="mira">О преподавателе <span>→</span></button>
+            </div>
+          </article>
+
+          <article class="teacher reveal" data-style="vinyasa">
+            <div class="teacher__avatar" style="--tone-1:#5c5f6b;--tone-2:#a89a8a">
+              <span>ЛС</span>
+              <i class="teacher__years">10 лет</i>
+            </div>
+            <div class="teacher__body">
+              <span class="teacher__style">аштанга · силовая</span>
+              <h3 class="teacher__name">Лев Соколов</h3>
+              <p class="teacher__quote">«Сила появляется там, где заканчивается привычка напрягаться».</p>
+              <button type="button" class="teacher__link" data-teacher="lev">О преподавателе <span>→</span></button>
+            </div>
+          </article>
+
+          <article class="teacher reveal" data-style="yin">
+            <div class="teacher__avatar" style="--tone-1:#7a5d63;--tone-2:#c99a8d">
+              <span>ДЛ</span>
+              <i class="teacher__years">7 лет</i>
+            </div>
+            <div class="teacher__body">
+              <span class="teacher__style">инь · релаксация</span>
+              <h3 class="teacher__name">Дарья Левина</h3>
+              <p class="teacher__quote">«Иногда самое смелое действие — просто лечь и ничего не делать».</p>
+              <button type="button" class="teacher__link" data-teacher="daria">О преподавателе <span>→</span></button>
+            </div>
+          </article>
+
+          <article class="teacher reveal" data-style="meditation">
+            <div class="teacher__avatar" style="--tone-1:#5f6a5a;--tone-2:#c2b391">
+              <span>ТА</span>
+              <i class="teacher__years">9 лет</i>
+            </div>
+            <div class="teacher__body">
+              <span class="teacher__style">медитация · нидра</span>
+              <h3 class="teacher__name">Тимур Асланов</h3>
+              <p class="teacher__quote">«Внимание — как кот: приходит, когда перестаёшь звать».</p>
+              <button type="button" class="teacher__link" data-teacher="timur">О преподавателе <span>→</span></button>
+            </div>
+          </article>
+
+          <article class="teacher teacher--join reveal" data-style="all">
+            <div class="teacher__avatar teacher__avatar--join" style="--tone-1:#3f4a3c;--tone-2:#8d9a80">
+              <span>＋</span>
+              <i class="teacher__years">набор</i>
+            </div>
+            <div class="teacher__body">
+              <span class="teacher__style">команда · открытая вакансия</span>
+              <h3 class="teacher__name">Ищем преподавателя</h3>
+              <p class="teacher__quote">«Нам важен не идеальный аштанга-дрилл, а умение замедляться вместе с группой».</p>
+              <a class="teacher__link" href="mailto:team@softhorizon.ru">Написать нам <span>→</span></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="quiz">
+      <div class="container">
+        <div class="quiz">
+          <div class="quiz__intro reveal">
+            <span class="eyebrow">подбор за минуту</span>
+            <h2 class="section__title">Не знаешь,<br>с чего <em>начать</em>?</h2>
+            <p class="quiz__text">
+              Три вопроса — и мы предложим практику под твоё состояние, а не под расписание. Без «правильных» ответов: отвечай первым импульсом.
+            </p>
+            <div class="quiz__progress">
+              <div class="quiz__bar"><span id="quiz-progress-bar"></span></div>
+              <span class="quiz__step" id="quiz-step-indicator">Шаг 1 из 3</span>
+            </div>
+            <p class="quiz__hint">Совет: если сомневаешься — выбирай «мягче». Первое занятие всегда можно поменять.</p>
+          </div>
+
+          <div class="quiz__panel reveal" id="quiz-container" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section__head section__head--split reveal">
+          <div>
+            <span class="eyebrow">стоимость</span>
+            <h2 class="section__title">Простые абонементы<br>без <em>мелкого шрифта</em></h2>
+          </div>
+          <div class="switch" id="pricing-switch" role="group" aria-label="Формат занятий">
+            <button type="button" class="switch__btn is-active" data-mode="studio" aria-pressed="true">В студии</button>
+            <button type="button" class="switch__btn" data-mode="online" aria-pressed="false">Онлайн</button>
+            <span class="switch__thumb" aria-hidden="true"></span>
+          </div>
+        </div>
+
+        <div class="trial reveal">
+          <div class="trial__left">
+            <span class="trial__tag">первый шаг</span>
+            <p class="trial__text"><strong>Первое занятие — 500 ₽.</strong> Любое направление, любой преподаватель, коврик и чай включены. Если не зайдёт — просто не приходите во второй раз.</p>
+          </div>
+          <button type="button" class="btn btn--primary" data-open-modal="modal-booking">Записаться на пробное</button>
+        </div>
+
+        <div class="plans" id="plans">
+          <article class="plan reveal">
+            <div class="plan__head">
+              <h3 class="plan__name">Разовое</h3>
+              <span class="plan__meta">без срока</span>
+            </div>
+            <p class="plan__desc">Когда хочется просто попробовать или прийти после долгой паузы.</p>
+            <div class="plan__price">
+              <strong class="plan__amount" data-studio="1 800" data-online="900">1 800</strong>
+              <span class="plan__currency">₽</span>
+            </div>
+            <ul class="plan__list">
+              <li>Любое занятие из расписания</li>
+              <li>Коврик, плед и травяной чай</li>
+              <li>Действует один визит</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--full" data-open-modal="modal-booking" data-plan="Разовое">Выбрать</button>
+          </article>
+
+          <article class="plan reveal">
+            <div class="plan__head">
+              <h3 class="plan__name">4 занятия</h3>
+              <span class="plan__meta">30 дней</span>
+            </div>
+            <p class="plan__desc">Спокойный старт: один раз в неделю плюс запас на перенос.</p>
+            <div class="plan__price">
+              <strong class="plan__amount" data-studio="6 400" data-online="3 200">6 400</strong>
+              <span class="plan__currency">₽</span>
+            </div>
+            <p class="plan__per" data-studio="≈ 1 600 ₽ за занятие" data-online="≈ 800 ₽ за занятие">≈ 1 600 ₽ за занятие</p>
+            <ul class="plan__list">
+              <li>Все направления и преподаватели</li>
+              <li>Заморозка на 7 дней</li>
+              <li>Перенос записи за 3 часа</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--full" data-open-modal="modal-booking" data-plan="4 занятия">Выбрать</button>
+          </article>
+
+          <article class="plan plan--featured reveal">
+            <div class="plan__head">
+              <h3 class="plan__name">8 занятий</h3>
+              <span class="plan__badge">выбор учеников</span>
+            </div>
+            <p class="plan__desc">Два раза в неделю — тот самый ритм, после которого практика становится привычкой.</p>
+            <div class="plan__price">
+              <strong class="plan__amount" data-studio="11 200" data-online="5 600">11 200</strong>
+              <span class="plan__currency">₽</span>
+            </div>
+            <p class="plan__per" data-studio="≈ 1 400 ₽ за занятие" data-online="≈ 700 ₽ за занятие">≈ 1 400 ₽ за занятие</p>
+            <ul class="plan__list">
+              <li>Все направления и преподаватели</li>
+              <li>Действует 60 дней</li>
+              <li>Гостевой визит для друга</li>
+              <li>Заморозка на 14 дней</li>
+            </ul>
+            <button type="button" class="btn btn--primary btn--full" data-open-modal="modal-booking" data-plan="8 занятий">Выбрать</button>
+          </article>
+
+          <article class="plan reveal">
+            <div class="plan__head">
+              <h3 class="plan__name">Безлимит</h3>
+              <span class="plan__meta">30 дней</span>
+            </div>
+            <p class="plan__desc">Для тех, кто уже в ритме: хоть каждый день, включая медитации.</p>
+            <div class="plan__price">
+              <strong class="plan__amount" data-studio="14 900" data-online="7 900">14 900</strong>
+              <span class="plan__currency">₽</span>
+            </div>
+            <p class="plan__per" data-studio="неограниченно" data-online="неограниченно">неограниченно</p>
+            <ul class="plan__list">
+              <li>Все занятия и медитации</li>
+              <li>Приоритетная запись</li>
+              <li>Два гостевых визита</li>
+              <li>Скидка 10% на воркшопы</li>
+            </ul>
+            <button type="button" class="btn btn--outline btn--full" data-open-modal="modal-booking" data-plan="Безлимит">Выбрать</button>
+          </article>
+        </div>
+
+        <p class="pricing__note reveal">Абонемент можно заморозить по болезни или поездки — просто напишите в Telegram. Остаток занятий не сгорает при переходе в другой зал.</p>
+      </div>
+    </section>
+
+    <section class="section section--tint" id="stories">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">истории учеников</span>
+            <h2 class="section__title">Что меняется, когда<br>перестаёшь <em>спешить</em></h2>
+          </div>
+        </div>
+
+        <div class="stories">
+          <figure class="story reveal">
+            <div class="story__top">
+              <span class="story__avatar" style="--tone-1:#7d5a44;--tone-2:#c58f63">Е</span>
+              <div>
+                <strong>Екатерина, 34</strong>
+                <span>дизайнер · в студии 2 года</span>
+              </div>
+            </div>
+            <blockquote>«Пришла с зажатой шеей и вечным ощущением дедлайна. Через полгода заметила, что стала отвечать клиентам не на третий вдох, а на пятый. Звучит мелочью, но это про всё».</blockquote>
+            <div class="story__stars" aria-label="5 из 5">★★★★★</div>
+          </figure>
+
+          <figure class="story reveal">
+            <div class="story__top">
+              <span class="story__avatar" style="--tone-1:#5c5f6b;--tone-2:#a89a8a">М</span>
+              <div>
+                <strong>Максим, 41</strong>
+                <span>предприниматель · в студии 10 месяцев</span>
+              </div>
+            </div>
+            <blockquote>«Всегда думал, что йога — это про гибкость и девушек в лосинах. Оказалось, про то, чтобы не орать на сотрудников после планёрки. Аштанга с Львом чинит голову лучше любого отпуска».</blockquote>
+            <div class="story__stars" aria-label="5 из 5">★★★★★</div>
+          </figure>
+
+          <figure class="story reveal">
+            <div class="story__top">
+              <span class="story__avatar" style="--tone-1:#7a5d63;--tone-2:#c99a8d">О</span>
+              <div>
+                <strong>Ольга, 29</strong>
+                <span>врач · в студии 3 года</span>
+              </div>
+            </div>
+            <blockquote>«Иногда прихожу просто лежать в инь. Никакой духовности, просто час, где от меня ничего не требуется. Врачи такое не выписывают, а зря».</blockquote>
+            <div class="story__stars" aria-label="5 из 5">★★★★★</div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container container--narrow">
+        <div class="section__head reveal">
+          <div>
+            <span class="eyebrow">вопросы</span>
+            <h2 class="section__title">Спрашивают <em>чаще всего</em></h2>
+          </div>
+        </div>
+
+        <div class="accordion reveal" id="faq-accordion">
+          <div class="accordion__item is-open">
+            <button type="button" class="accordion__header" aria-expanded="true">
+              <span>Я совсем не гибкий. Мне точно подойдёт?</span>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__content">
+              <div class="accordion__inner">
+                Гибкость — не входной билет, а один из результатов. На первом занятии мы даём упрощённые варианты каждой позы и блоки под руки и колени. Половина наших учеников пришла с нулевой растяжкой и сидячей работой.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button type="button" class="accordion__header" aria-expanded="false">
+              <span>Что взять с собой на первое занятие?</span>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__content">
+              <div class="accordion__inner">
+                Только удобную одежду и бутылку воды. Коврики, пледики, болстеры и ремни у нас есть — дезинфицируем после каждого класса. Обувь не нужна: практикуем босиком. Душ и раздевалки с замками на этаже.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button type="button" class="accordion__header" aria-expanded="false">
+              <span>Можно ли прийти беременной или после травмы?</span>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__content">
+              <div class="accordion__inner">
+                Да, но сначала напишите нам: мы подберём преподавателя с опытом в prenatal-практике или восстановлении и обсудим ограничения. При серьёзных травмах попросим разрешение врача — это не формальность, а забота о вас.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button type="button" class="accordion__header" aria-expanded="false">
+              <span>Как отменить или перенести запись?</span>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__content">
+              <div class="accordion__inner">
+                За 3 часа до начала — свободно, в приложении или одним сообщением в Telegram. Позже — списывается занятие, но если причина уважительная, мы почти всегда возвращаем его вручную.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button type="button" class="accordion__header" aria-expanded="false">
+              <span>Абонемент действует в обоих залах?</span>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__content">
+              <div class="accordion__inner">
+                Да. «Рассвет» и «Небо» — это два зала в одном здании, расписание общее. Онлайн-абонемент даёт доступ к прямым эфирам и записям на 7 дней, а также к любым занятиям в студии со скидкой 30%.
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button type="button" class="accordion__header" aria-expanded="false">
+              <span>Есть ли парковка и где вход?</span>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__content">
+              <div class="accordion__inner">
+                Вход со двора, вторая арка от переулка, код 1909 на домофоне. Гостевая парковка на два места — предупредите заранее. Метро «Маяковская» — 4 минуты пешком, «Пушкинская» — 8.
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta" id="start">
+      <div class="container">
+        <div class="cta__box">
+          <div class="cta__info reveal">
+            <span class="eyebrow">начни с одного вдоха</span>
+            <h2 class="cta__title">Запишись на первое<br>занятие за <em>500 ₽</em></h2>
+            <p class="cta__text">
+              Оставьте контакт — администратор напишет в течение 15 минут в рабочее время, подберёт время и преподавателя под ваш запрос. Без звонков-роботов и навязчивых напоминаний.
+            </p>
+            <ul class="cta__list">
+              <li><span>✦</span> Подберём практику и время без обязательств</li>
+              <li><span>✦</span> Коврик, плед и чай уже включены</li>
+              <li><span>✦</span> Можно перенести или отменить за 3 часа</li>
+            </ul>
+
+            <div class="cta__contact">
+              <a href="tel:+74951234567">+7 495 123-45-67</a>
+              <span>ежедневно 07:00–22:00</span>
+            </div>
+          </div>
+
+          <form class="form reveal" id="lead-form" novalidate>
+            <h3 class="form__title">Заявка на пробное занятие</h3>
+
+            <div class="field">
+              <label class="field__label" for="lead-name">Как вас зовут *</label>
+              <input class="input" type="text" id="lead-name" name="name" placeholder="Например, Анна" autocomplete="name" required>
+              <span class="field__error">Напишите имя — как к вам обращаться</span>
+            </div>
+
+            <div class="field">
+              <label class="field__label" for="lead-phone">Телефон или Telegram *</label>
+              <input class="input" type="tel" id="lead-phone" name="phone" placeholder="+7 (999) 000-00-00" autocomplete="tel" required>
+              <span class="field__error">Похоже, в номере не хватает цифр</span>
+            </div>
+
+            <div class="field">
+              <label class="field__label" id="lead-direction-label">Интересующее направление</label>
+              <div class="select" data-select>
+                <input type="hidden" name="direction" value="Пока не выбрал(а)" id="lead-direction">
+                <button type="button" class="select__trigger" aria-labelledby="lead-direction-label" aria-expanded="false">
+                  <span class="select__value">Пока не выбрал(а)</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                </button>
+                <ul class="select__options" role="listbox">
+                  <li class="select__option is-selected" role="option" data-value="Пока не выбрал(а)">Пока не выбрал(а)</li>
+                  <li class="select__option" role="option" data-value="Хатха">Хатха · основа и опора</li>
+                  <li class="select__option" role="option" data-value="Винаяса">Винаяса · дыхание в движении</li>
+                  <li class="select__option" role="option" data-value="Инь-йога">Инь-йога · тишина в глубине</li>
+                  <li class="select__option" role="option" data-value="Медитация">Медитация · тишина ума</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="field">
+              <span class="field__label">Удобное время</span>
+              <div class="pills" role="radiogroup" aria-label="Удобное время">
+                <label class="pill"><input type="radio" name="time" value="Утро 07:00–10:00" checked><span>Утро</span></label>
+                <label class="pill"><input type="radio" name="time" value="День 12:00–16:00"><span>День</span></label>
+                <label class="pill"><input type="radio" name="time" value="Вечер 18:00–22:00"><span>Вечер</span></label>
+              </div>
+            </div>
+
+            <label class="check">
+              <input type="checkbox" name="consent" required>
+              <span>Согласен(на) на обработку данных и с <a href="#faq">политикой студии</a></span>
+            </label>
+
+            <button type="submit" class="btn btn--primary btn--lg btn--full">Отправить заявку</button>
+            <p class="form__note">Нажимая кнопку, вы ничего не оплачиваете. Оплата — после подтверждения времени.</p>
+
+            <div class="form__success" hidden>
+              <span class="form__success-icon">✷</span>
+              <h4>Заявка отправлена</h4>
+              <p>Администратор свяжется с вами в течение 15 минут. А пока — сделайте один медленный выдох.</p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#hero" class="logo" aria-label="Soft Horizon — на главную">
+            <span class="logo__mark" aria-hidden="true">
+              <svg viewBox="0 0 40 40" fill="none">
+                <circle cx="20" cy="21" r="10.5" stroke="currentColor" stroke-width="1.6"/>
+                <path d="M3 21h34" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="logo__text">soft<span>horizon</span></span>
+          </a>
+          <p class="footer__desc">Тихая студия йоги в центре Москвы. Два зала, одиннадцать преподавателей и практика, которая возвращает к себе.</p>
+          <div class="footer__socials">
+            <a href="#" aria-label="Telegram">tg</a>
+            <a href="#" aria-label="WhatsApp">wa</a>
+            <a href="#" aria-label="VK">vk</a>
+          </div>
+        </div>
+
+        <nav class="footer__col" aria-label="Разделы сайта">
+          <span class="footer__title">Студия</span>
+          <a href="#philosophy">О нас</a>
+          <a href="#teachers">Преподаватели</a>
+          <a href="#pricing">Стоимость</a>
+          <a href="#faq">Вопросы</a>
+        </nav>
+
+        <div class="footer__col">
+          <span class="footer__title">Практики</span>
+          <a href="#directions">Хатха</a>
+          <a href="#directions">Винаяса</a>
+          <a href="#directions">Инь-йога</a>
+          <a href="#directions">Медитация</a>
+        </div>
+
+        <div class="footer__col footer__col--wide">
+          <span class="footer__title">Контакты</span>
+          <a href="tel:+74951234567">+7 495 123-45-67</a>
+          <a href="mailto:hello@softhorizon.ru">hello@softhorizon.ru</a>
+          <p>Москва, Хлебный переулок, 9<br>вход со двора, домофон 1909</p>
+          <p>Ежедневно 07:00–22:00</p>
+        </div>
+      </div>
+
+      <div class="footer__bottom">
+        <p>© 2026 Soft Horizon. Все права защищены.</p>
+        <p>ИП Верещагина А. С. · ОГРНИП 314770000123456</p>
+        <button type="button" class="footer__up" aria-label="Наверх">↑</button>
+      </div>
+    </div>
+  </footer>
+
+  <div class="modal" id="modal-booking" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modal-booking-title">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть окно">&times;</button>
+      <span class="eyebrow">первый шаг</span>
+      <h3 class="modal__title" id="modal-booking-title">Запись на занятие</h3>
+      <p class="modal__desc">Оставьте контакт — администратор подберёт время и преподавателя. Пробное занятие — 500 ₽.</p>
+
+      <div class="modal__banner" id="booking-plan-note" hidden>
+        <span>Выбран абонемент:</span>
+        <strong id="booking-plan-value"></strong>
+      </div>
+
+      <form class="form form--modal" id="modal-booking-form" novalidate>
+        <div class="field">
+          <label class="field__label" for="modal-name">Имя *</label>
+          <input class="input" type="text" id="modal-name" name="name" placeholder="Как к вам обращаться" autocomplete="name" required>
+          <span class="field__error">Напишите, пожалуйста, имя</span>
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="modal-phone">Телефон *</label>
+          <input class="input" type="tel" id="modal-phone" name="phone" placeholder="+7 (999) 000-00-00" autocomplete="tel" required>
+          <span class="field__error">Похоже, в номере не хватает цифр</span>
+        </div>
+
+        <div class="field">
+          <label class="field__label" id="modal-direction-label">Направление</label>
+          <div class="select" data-select>
+            <input type="hidden" name="direction" value="Хатха" id="modal-direction">
+            <button type="button" class="select__trigger" aria-labelledby="modal-direction-label" aria-expanded="false">
+              <span class="select__value">Хатха</span>
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <ul class="select__options" role="listbox">
+              <li class="select__option is-selected" role="option" data-value="Хатха">Хатха</li>
+              <li class="select__option" role="option" data-value="Винаяса">Винаяса</li>
+              <li class="select__option" role="option" data-value="Инь-йога">Инь-йога</li>
+              <li class="select__option" role="option" data-value="Медитация">Медитация</li>
+              <li class="select__option" role="option" data-value="Пока не выбрал(а)">Пока не выбрал(а)</li>
+            </ul>
+          </div>
+        </div>
+
+        <label class="check">
+          <input type="checkbox" name="consent" required>
+          <span>Согласен(на) на обработку данных</span>
+        </label>
+
+        <button type="submit" class="btn btn--primary btn--full btn--lg">Записаться</button>
+
+        <div class="form__success" hidden>
+          <span class="form__success-icon">✷</span>
+          <h4>Готово, место придержим</h4>
+          <p>Администратор напишет в течение 15 минут и подтвердит время.</p>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div class="modal" id="modal-teacher" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog modal__dialog--wide" role="dialog" aria-modal="true" aria-labelledby="teacher-modal-name">
+      <button type="button" class="modal__close" data-close-modal aria-label="Закрыть окно">&times;</button>
+      <div class="teacher-profile">
+        <div class="teacher-profile__head">
+          <span class="teacher__avatar teacher__avatar--lg" id="teacher-modal-avatar" style="--tone-1:#7d5a44;--tone-2:#c58f63">АВ</span>
+          <div>
+            <span class="teacher__style" id="teacher-modal-style">хатха · пранаяма</span>
+            <h3 class="modal__title" id="teacher-modal-name">Анна Верещагина</h3>
+            <span class="teacher-profile__exp" id="teacher-modal-exp">12 лет практики · 6 лет преподавания</span>
+          </div>
+        </div>
+        <blockquote class="teacher-profile__quote" id="teacher-modal-quote">«Тело не любит спешки».</blockquote>
+        <p class="teacher-profile__bio" id="teacher-modal-bio"></p>
+        <div class="teacher-profile__tags" id="teacher-modal-tags"></div>
+        <div class="teacher-profile__schedule" id="teacher-modal-schedule"></div>
+        <button type="button" class="btn btn--primary btn--full" data-open-modal="modal-booking" id="teacher-modal-cta">Записаться к преподавателю</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast__icon">✷</span>
+    <div>
+      <strong>Заявка принята</strong>
+      <p>Скоро напишем — проверьте Telegram.</p>
+    </div>
+    <button type="button" class="toast__close" aria-label="Закрыть уведомление">✕</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
